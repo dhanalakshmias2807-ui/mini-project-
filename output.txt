@@ -1,0 +1,2131 @@
+==============================================================================
+ EDA PIPELINE - EXECUTION OUTPUT
+ Dataset   : demo_project.csv  (4,120 rows x 120 columns)
+ Script    : eda_pipeline.py
+ Source    : Recorded output of the notebook run (Untitled5__1_)
+ Charts    : see eda_graphs.png (5 charts)
+==============================================================================
+
+KEY FINDINGS
+  - Duplicate rows            : 0
+  - Columns with missing data : many (e.g. angle_k = 2,237 NaN; scores = 4,120 NaN)
+  - Numeric columns used      : 47 (after dropping all-NaN column 'J')
+  - Normalisation             : L2, 4,120 x 47 matrix
+
+
+==============================================================================
+ [01] STAGE 1 - LOAD
+==============================================================================
+Libraries imported successfully
+Dataset loaded successfully
+
+==============================================================================
+ [02] STAGE 2 - VALIDATION: DUPLICATE AUDIT
+==============================================================================
+Duplicate Records:
+Total Duplicate Rows: 0
+
+==============================================================================
+ [03] STAGE 2 - VALIDATION: MISSING-VALUE AUDIT (per column)
+==============================================================================
+source_table               0
+task                    1084
+file_type               1528
+file_name               1528
+angle_k                 2237
+                        ... 
+chem_lambda_eff         4120
+dqi_value_errors        4120
+dqi_phase_errors        4120
+geometric_mean_score    4120
+all_pass                4120
+Length: 120, dtype: int64
+
+==============================================================================
+ [04] STAGE 3 - DESCRIPTIVE STATISTICS
+==============================================================================
+Descriptive Statistics:
+Mean:
+angle_k                     7.430153e+00
+qubits                      2.189307e+02
+toffoli_static              2.933158e+04
+ops                         3.517929e+06
+n_sources                   3.787717e+00
+verified_score              9.763799e+10
+verified_toffoli_count      1.109545e+05
+n_loaders                   1.342531e+01
+qubits_max                  1.272082e+02
+toffoli_static_sum          5.242216e+03
+ops_sum                     6.403763e+05
+loaders_included            1.291037e+01
+verified_lambda_eff         4.690490e+01
+verified_num_qubits         4.270000e+02
+local_task_score            8.850211e+10
+R                           9.176056e+00
+B                           1.435458e+02
+C                           5.060563e+01
+J                                    NaN
+brot                        8.056338e+00
+KEEP_BITS                   1.000000e+01
+error_1_mHa                 1.686420e+01
+error_2_mHa                 1.997876e+01
+Lambda                      2.905879e+02
+E_gap                       3.916487e+00
+lambda_eff                  4.754336e+01
+T_total                     1.720185e+04
+T_angles                    9.752986e+03
+Q_total                     4.335282e+02
+dqi_zero_failure_cost       4.495248e+11
+dqi_expected_cost           3.802676e+11
+distinct_files              2.226908e+01
+first_source_of             5.232932e+00
+first_source_of_included    4.869478e+00
+base_lambda_eff             4.690619e+01
+lambda_eff_change          -1.567680e-04
+error_1                     2.000000e-02
+error_2                     2.000000e-02
+official_chem_score         2.949853e+08
+official_toffoli            1.472800e+04
+official_qubits             4.270000e+02
+invsqrt_score               8.509642e+04
+dqi_score                   3.656237e+11
+chem_score                  2.960372e+08
+chem_lambda_eff             4.690404e+01
+dqi_value_errors            7.142857e-02
+dqi_phase_errors            0.000000e+00
+geometric_mean_score        2.649427e+01
+dtype: float64
+
+Median:
+angle_k                     7.000000e+00
+qubits                      1.280000e+02
+toffoli_static              2.950000e+02
+ops                         4.254000e+04
+n_sources                   1.000000e+00
+verified_score              2.972370e+08
+verified_toffoli_count      1.484000e+04
+n_loaders                   1.500000e+01
+qubits_max                  1.280000e+02
+toffoli_static_sum          4.168000e+03
+ops_sum                     5.872230e+05
+loaders_included            1.500000e+01
+verified_lambda_eff         4.690698e+01
+verified_num_qubits         4.270000e+02
+local_task_score            3.288144e+08
+R                           8.000000e+00
+B                           1.430000e+02
+C                           4.500000e+01
+J                                    NaN
+brot                        8.000000e+00
+KEEP_BITS                   1.000000e+01
+error_1_mHa                 1.994924e+01
+error_2_mHa                 1.999979e+01
+Lambda                      2.853213e+02
+E_gap                       3.914899e+00
+lambda_eff                  4.710586e+01
+T_total                     1.623700e+04
+T_angles                    8.577000e+03
+Q_total                     4.280000e+02
+dqi_zero_failure_cost       3.817646e+11
+dqi_expected_cost           3.756971e+11
+distinct_files              1.800000e+01
+first_source_of             1.000000e+00
+first_source_of_included    1.000000e+00
+base_lambda_eff             4.690589e+01
+lambda_eff_change          -3.136904e-05
+error_1                     2.000000e-02
+error_2                     2.000000e-02
+official_chem_score         2.949842e+08
+official_toffoli            1.472800e+04
+official_qubits             4.270000e+02
+invsqrt_score               7.871953e+04
+dqi_score                   3.602099e+11
+chem_score                  2.951279e+08
+chem_lambda_eff             4.690659e+01
+dqi_value_errors            0.000000e+00
+dqi_phase_errors            0.000000e+00
+geometric_mean_score        2.730241e+01
+dtype: float64
+
+Mode:
+source_table                  circuits
+task                         chemistry
+file_type                      circuit
+file_name               submission.npz
+angle_k                            4.0
+                             ...      
+chem_lambda_eff              46.896866
+dqi_value_errors                   0.0
+dqi_phase_errors                   0.0
+geometric_mean_score         27.302405
+all_pass                          True
+Name: 0, Length: 120, dtype: object
+
+Standard Deviation:
+angle_k                     4.872693e+00
+qubits                      2.408337e+02
+toffoli_static              2.235723e+05
+ops                         1.553080e+07
+n_sources                   7.613930e+00
+verified_score              1.675161e+11
+verified_toffoli_count      1.720234e+05
+n_loaders                   5.021621e+00
+qubits_max                  2.164393e+00
+toffoli_static_sum          5.869386e+03
+ops_sum                     3.178528e+05
+loaders_included            5.441175e+00
+verified_lambda_eff         4.292103e-03
+verified_num_qubits         0.000000e+00
+local_task_score            2.228726e+11
+R                           6.746075e+00
+B                           2.360125e+01
+C                           1.413487e+01
+J                                    NaN
+brot                        4.412422e-01
+KEEP_BITS                   0.000000e+00
+error_1_mHa                 3.943084e+00
+error_2_mHa                 1.433173e-01
+Lambda                      8.363459e+00
+E_gap                       8.674491e-03
+lambda_eff                  6.977294e-01
+T_total                     8.307909e+03
+T_angles                    7.597101e+03
+Q_total                     3.827245e+01
+dqi_zero_failure_cost       3.001348e+11
+dqi_expected_cost           8.192544e+09
+distinct_files              5.941187e+01
+first_source_of             3.600305e+01
+first_source_of_included    3.596551e+01
+base_lambda_eff             7.234142e-04
+lambda_eff_change           2.319229e-04
+error_1                     1.997257e-15
+error_2                     6.292576e-12
+official_chem_score         3.107856e+03
+official_toffoli            0.000000e+00
+official_qubits             0.000000e+00
+invsqrt_score               7.648657e+03
+dqi_score                   6.556570e+09
+chem_score                  1.180306e+06
+chem_lambda_eff             4.745584e-03
+dqi_value_errors            2.672612e-01
+dqi_phase_errors            0.000000e+00
+geometric_mean_score        9.722511e-01
+dtype: float64
+
+Variance:
+angle_k                     2.374314e+01
+qubits                      5.800086e+04
+toffoli_static              4.998456e+10
+ops                         2.412058e+14
+n_sources                   5.797193e+01
+verified_score              2.806163e+22
+verified_toffoli_count      2.959207e+10
+n_loaders                   2.521668e+01
+qubits_max                  4.684596e+00
+toffoli_static_sum          3.444969e+07
+ops_sum                     1.010304e+11
+loaders_included            2.960639e+01
+verified_lambda_eff         1.842215e-05
+verified_num_qubits         0.000000e+00
+local_task_score            4.967218e+22
+R                           4.550953e+01
+B                           5.570191e+02
+C                           1.997945e+02
+J                                    NaN
+brot                        1.946947e-01
+KEEP_BITS                   0.000000e+00
+error_1_mHa                 1.554791e+01
+error_2_mHa                 2.053986e-02
+Lambda                      6.994745e+01
+E_gap                       7.524680e-05
+lambda_eff                  4.868263e-01
+T_total                     6.902134e+07
+T_angles                    5.771595e+07
+Q_total                     1.464780e+03
+dqi_zero_failure_cost       9.008091e+22
+dqi_expected_cost           6.711778e+19
+distinct_files              3.529771e+03
+first_source_of             1.296219e+03
+first_source_of_included    1.293518e+03
+base_lambda_eff             5.233281e-07
+lambda_eff_change           5.378824e-08
+error_1                     3.989034e-30
+error_2                     3.959652e-23
+official_chem_score         9.658771e+06
+official_toffoli            0.000000e+00
+official_qubits             0.000000e+00
+invsqrt_score               5.850196e+07
+dqi_score                   4.298861e+19
+chem_score                  1.393122e+12
+chem_lambda_eff             2.252057e-05
+dqi_value_errors            7.142857e-02
+dqi_phase_errors            0.000000e+00
+geometric_mean_score        9.452722e-01
+dtype: float64
+
+Minimum:
+angle_k                     0.000000e+00
+qubits                      3.600000e+01
+toffoli_static              1.990000e+02
+ops                         1.376700e+04
+n_sources                   1.000000e+00
+verified_score              7.867357e+04
+verified_toffoli_count      1.213865e+03
+n_loaders                   0.000000e+00
+qubits_max                  1.060000e+02
+toffoli_static_sum          2.580000e+02
+ops_sum                     1.768400e+04
+loaders_included            0.000000e+00
+verified_lambda_eff         4.689687e+01
+verified_num_qubits         4.270000e+02
+local_task_score            9.386336e+04
+R                           4.000000e+00
+B                           6.000000e+01
+C                           3.000000e+01
+J                                    NaN
+brot                        8.000000e+00
+KEEP_BITS                   1.000000e+01
+error_1_mHa                 3.185195e+00
+error_2_mHa                 1.863957e+01
+Lambda                      2.825819e+02
+E_gap                       3.914898e+00
+lambda_eff                  4.687465e+01
+T_total                     1.490800e+04
+T_angles                    8.246000e+03
+Q_total                     4.150000e+02
+dqi_zero_failure_cost       3.738447e+11
+dqi_expected_cost           3.741666e+11
+distinct_files              1.000000e+00
+first_source_of             0.000000e+00
+first_source_of_included    0.000000e+00
+base_lambda_eff             4.690566e+01
+lambda_eff_change          -4.243933e-04
+error_1                     2.000000e-02
+error_2                     2.000000e-02
+official_chem_score         2.949829e+08
+official_toffoli            1.472800e+04
+official_qubits             4.270000e+02
+invsqrt_score               7.867357e+04
+dqi_score                   3.602099e+11
+chem_score                  2.949829e+08
+chem_lambda_eff             4.689687e+01
+dqi_value_errors            0.000000e+00
+dqi_phase_errors            0.000000e+00
+geometric_mean_score        2.532855e+01
+dtype: float64
+
+Maximum:
+angle_k                     2.400000e+01
+qubits                      1.895000e+03
+toffoli_static              5.725461e+06
+ops                         1.320460e+08
+n_sources                   1.010000e+02
+verified_score              3.752766e+11
+verified_toffoli_count      3.941169e+05
+n_loaders                   3.000000e+01
+qubits_max                  1.280000e+02
+toffoli_static_sum          4.371400e+04
+ops_sum                     3.241737e+06
+loaders_included            3.000000e+01
+verified_lambda_eff         4.690754e+01
+verified_num_qubits         4.270000e+02
+local_task_score            2.386534e+12
+R                           6.500000e+01
+B                           3.330000e+02
+C                           1.280000e+02
+J                                    NaN
+brot                        1.200000e+01
+KEEP_BITS                   1.000000e+01
+error_1_mHa                 2.000000e+01
+error_2_mHa                 2.000000e+01
+Lambda                      3.084559e+02
+E_gap                       4.004080e+00
+lambda_eff                  4.952954e+01
+T_total                     9.323700e+04
+T_angles                    7.948000e+04
+Q_total                     7.420000e+02
+dqi_zero_failure_cost       2.366415e+12
+dqi_expected_cost           4.027278e+11
+distinct_files              1.306000e+03
+first_source_of             7.900000e+02
+first_source_of_included    7.900000e+02
+base_lambda_eff             4.690701e+01
+lambda_eff_change          -1.454178e-05
+error_1                     2.000000e-02
+error_2                     2.000000e-02
+official_chem_score         2.949888e+08
+official_toffoli            1.472800e+04
+official_qubits             4.270000e+02
+invsqrt_score               9.386336e+04
+dqi_score                   3.752766e+11
+chem_score                  2.975585e+08
+chem_lambda_eff             4.690754e+01
+dqi_value_errors            1.000000e+00
+dqi_phase_errors            0.000000e+00
+geometric_mean_score        2.731219e+01
+dtype: float64
+
+Summary:
+
+==============================================================================
+ [05] STAGE 3 - FREQUENCY DISTRIBUTION
+==============================================================================
+Frequency Distribution:
+
+ source_table
+source_table
+circuits           2606
+families            569
+sources             498
+public_manifest     444
+receipts             14
+refits                3
+Name: count, dtype: int64
+
+ task
+task
+chemistry    2644
+dqi           204
+invsqrt       202
+Name: count, dtype: int64
+
+ file_type
+file_type
+circuit          2143
+factorization     463
+Name: count, dtype: int64
+
+ file_name
+file_name
+submission.npz            408
+angle_k_4.kmb             128
+angle_k_5.kmb             128
+invsqrt.kmb               127
+angle_k_3.kmb             126
+                         ... 
+pair_factor.npz             1
+all_c.npz                   1
+._submission.npz            1
+current_checkpoint.npz      1
+7-bit_random-9041.npz       1
+Name: count, Length: 88, dtype: int64
+
+ angle_k
+angle_k
+4.0     128
+5.0     128
+3.0     126
+6.0     125
+7.0     124
+2.0     123
+1.0     122
+8.0     122
+14.0    121
+9.0     119
+10.0    119
+0.0     116
+13.0    115
+11.0    113
+12.0    112
+18.0     12
+17.0     12
+16.0     12
+15.0     12
+21.0      6
+20.0      6
+23.0      6
+22.0      6
+19.0      6
+24.0      6
+Name: count, dtype: int64
+
+ sha12
+sha12
+0104d1b44d73    2
+034c7c2a54d5    2
+04900d11e231    2
+07314803a092    2
+0766a111a76f    2
+               ..
+fa12f4220869    1
+fb3924219614    1
+fe5de9128c44    1
+fe6a58b57417    1
+ffcc1ee812ac    1
+Name: count, Length: 2978, dtype: int64
+
+ sha256
+sha256
+3132ecabb304c0582f8ffe5b8d087b4dcc22aa9b724b1ad0ca17f079dd7f4669    2
+6c6a734dbcb693bb18950a4e4ab84e630854df90dbe6558ed3cef3ecc89b0666    2
+af846e54422c303c1c2269d8bd14214868e130269c21303218390de81116e440    2
+1ab3ac53d442d74410cc753d140fb3008057672d2fcde67b563bfef3808339e5    2
+12729d9fd6bfaa85c5ef7ce7d90a7f8bbcdb9aa05a3698399efe1226521fb570    1
+                                                                   ..
+fa12f4220869737c3f9b36f342bbc25e7556277e85c45ee683faf1bc8149a5b8    1
+fb3924219614c13560d14df3dabc8bb1dacc85fc795e5b5ccfc9c014be336d13    1
+fe5de9128c447dfd5e50913bd852b09cd2c6aebe1d9ee07a13c17bd0b22150e9    1
+fe6a58b57417aa95b3017b9014676d5986637acf321aafc3566fe8930a18f35e    1
+ffcc1ee812aca09ab5443e565dc033b7797215a5847859510964cf59d40fdc8b    1
+Name: count, Length: 1052, dtype: int64
+
+ qubits
+qubits
+128.0    981
+126.0    410
+127.0    117
+125.0     92
+430.0     85
+        ... 
+208.0      1
+730.0      1
+690.0      1
+415.0      1
+681.0      1
+Name: count, Length: 90, dtype: int64
+
+ toffoli_static
+toffoli_static
+3974.0    65
+310.0     58
+297.0     49
+280.0     48
+263.0     48
+          ..
+343.0      1
+335.0      1
+231.0      1
+316.0      1
+309.0      1
+Name: count, Length: 305, dtype: int64
+
+ ops
+ops
+69782187.0    5
+85101909.0    5
+35426.0       3
+35471.0       3
+23877.0       3
+             ..
+38182.0       1
+45335.0       1
+39196.0       1
+43926.0       1
+86446.0       1
+Name: count, Length: 1981, dtype: int64
+
+ metrics_status
+metrics_status
+ok                                                         2043
+not a circuit                                               463
+not measured: found only by a v2 hash scan (no kickmix)      42
+ok (counted from the kmx text)                               34
+ok (measured by kickmix in the December scan)                19
+not measured: kickmix failed to load in the scan run          5
+Name: count, dtype: int64
+
+ family_ids
+family_ids
+anazemcev__quantum-circuits-881q-paired-dqi-r6-df-thc__2ea5e6f7efcc                                                                26
+phucthaiv02__qcc-verified-portfolio-df-thc-retraining-study__ff9210109537                                                          26
+mizeroluckygall__quantum-circuits-rotation-calibration__297347044311                                                               26
+anazemcev__quantum-circuits-source-exact-compilation__02993084cf17                                                                 26
+marculera__df-thc-merge-groups-before-dropping-them__d437a0ed8c8b                                                                  26
+                                                                                                                                   ..
+leotang09__vqcc-t7421-submission__fd02c7f730b0                                                                                      1
+chetanamachireddy__quantum-circuit-compilation-from-source__fd4d4d00e904;manwithacat__vqcc-apache-public-circuits__fd4d4d00e904     1
+alexahern__vqcc-cand-v57-reproduction-28-180851__ff3a6edbee2a                                                                       1
+maoxin123__lb-25-303-combined-invsqrt-refit-chem__ff5e05ee6b68;manwithacat__vqcc-apache-public-circuits__ff5e05ee6b68               1
+magmacot__quantum-circuits-clean-workspace-reuse__ffd648f82bb3                                                                      1
+Name: count, Length: 667, dtype: int64
+
+ first_source_type
+first_source_type
+notebook    2039
+dataset     1136
+Name: count, dtype: int64
+
+ first_source_ref
+first_source_ref
+manwithacat/vqcc-apache-public-circuits                           1015
+marculera/df-thc-merge-groups-before-dropping-them                  80
+manwithacat/vqcc-hedge-wizardry                                     43
+hermesrmtupinamba/notebook6c1f027398                                37
+manwithacat/quantum-voodoo-2-electric-boogaloo                      36
+                                                                  ... 
+nathanchandrasekar/notebook9036d82d88                                1
+wenbodai/qcc-best-verified-portfolio-28-2344-lb                      1
+ghazarosbarseghyan91/qcc-28-17-4-022-toffoli-chemistry-loaders       1
+xianyu3/vqcc-v52-asterios-invsqrt-20261114                           1
+billedenfield/vqcc-generator-line-sources                            1
+Name: count, Length: 299, dtype: int64
+
+ first_source_url
+first_source_url
+https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits                       1015
+https://www.kaggle.com/code/marculera/df-thc-merge-groups-before-dropping-them                  80
+https://www.kaggle.com/datasets/manwithacat/vqcc-hedge-wizardry                                 43
+https://www.kaggle.com/code/hermesrmtupinamba/notebook6c1f027398                                37
+https://www.kaggle.com/code/manwithacat/quantum-voodoo-2-electric-boogaloo                      36
+                                                                                              ... 
+https://www.kaggle.com/code/nathanchandrasekar/notebook9036d82d88                                1
+https://www.kaggle.com/code/wenbodai/qcc-best-verified-portfolio-28-2344-lb                      1
+https://www.kaggle.com/code/ghazarosbarseghyan91/qcc-28-17-4-022-toffoli-chemistry-loaders       1
+https://www.kaggle.com/code/xianyu3/vqcc-v52-asterios-invsqrt-20261114                           1
+https://www.kaggle.com/datasets/billedenfield/vqcc-generator-line-sources                        1
+Name: count, Length: 299, dtype: int64
+
+ first_source_path
+first_source_path
+dfthcsos                                                                                                            200
+submission.zip:dfthcsos/submission.npz                                                                              168
+submission.zip:dqi.kmb                                                                                               82
+submission.zip:invsqrt.kmb                                                                                           81
+submission.zip:dfthcsos/angle_k_5.kmb                                                                                54
+                                                                                                                   ... 
+dfthcsos_generator/dfthcsos_generator/table_chain/research/CODEX_TAKEOVER_20261118/pro3_chem_arch/row_importance      1
+dfthcsos_generator/dfthcsos_generator/table_chain/research/chem_codes_20261113/codes_b3/package38/circuits            1
+dfthcsos_generator/dfthcsos_generator/table_chain/research/chem_codes_20261113/codes_b3/package38                     1
+dfthcsos_generator/dfthcsos_generator/table_chain/research/codex_chem_pkg40_20261118/safe_arm                         1
+dfthcsos_generator/dfthcsos_generator/table_chain/research/codex_chem_pkg40_20261118/safe_arm/package40               1
+Name: count, Length: 1738, dtype: int64
+
+ author
+author
+manwithacat                                 1134
+marculera                                     97
+atakanaldemir                                 94
+anazemcev                                     89
+avazaku                                       72
+                                            ... 
+manwithacat (Hedge Wizardry HW-15)             1
+Vyas Senthilkumar                              1
+manwithacat (friends composite assembly)       1
+Heliosli (assembly)                            1
+RD_Accel                                       1
+Name: count, Length: 229, dtype: int64
+
+ author_url
+author_url
+https://www.kaggle.com/manwithacat         874
+https://www.kaggle.com/marculera            91
+https://www.kaggle.com/anazemcev            84
+https://www.kaggle.com/atakanaldemir        82
+https://www.kaggle.com/kozykappa            58
+                                          ... 
+https://www.kaggle.com/mliston               1
+https://www.kaggle.com/balramsrinivasan      1
+https://www.kaggle.com/kanoorisaiteja        1
+https://www.kaggle.com/ratnachand            1
+https://www.kaggle.com/kirderf               1
+Name: count, Length: 153, dtype: int64
+
+ credited_notebook_url
+credited_notebook_url
+https://www.kaggle.com/code/dmitriigluzdov/quantum-circuit-compilation-from-source          164
+https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio              121
+https://www.kaggle.com/code/nilanjansaha123/21-87-fused-dqi-c46-chemistry-gold               64
+https://www.kaggle.com/datasets/mrmeows/qcc-1375-open-circuits                               61
+https://www.kaggle.com/code/matousakura/best-of-public-portfolio-vqcc-24-0x-class            50
+                                                                                           ... 
+https://www.kaggle.com/code/kalidenaiarys/quantum-circuit-compilation-public-lb-24-59425      1
+https://www.kaggle.com/datasets/prvsiyan/vqcc-hw12-chemistry-circuits-snapshot                1
+https://www.kaggle.com/code/busyaprime/lb-22-86841-22x-cheaper-than-google-s-circuits         1
+https://www.kaggle.com/code/somejoint/quantum-circuits-22-67-local-gm-full-xor-chem           1
+https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made                 1
+Name: count, Length: 86, dtype: int64
+
+ credited_author
+credited_author
+Dmitrii Gluzdov                             164
+alex chilton                                125
+Nilanjan_Saha123                             87
+Agniv Banerjee                               62
+mrmeows                                      61
+matousakura                                  50
+Heliosli                                     50
+Isabe11aM00re                                46
+Kozykorpesh                                  36
+i want to run gemma 9b                       33
+sigmaborov                                   29
+Or4k2!                                       28
+Atakan Aldemir                               23
+Syed Asad Ali                                22
+Ahmed Berat Özer                             19
+Magmucot                                     17
+Pablo Diego Pereira                          15
+avazaku                                      14
+qiuqiu                                       13
+Kirill Tymchishin                            13
+Leo Tang                                     12
+manwithacat                                  11
+AlekseiProvorov                              10
+Lera                                          6
+yoyobar                                       5
+Akmal Xodarev (Busya PRIME)                   5
+maoxin123                                     5
+Sargis Khachatryan                            4
+Den Pugovkin                                  4
+SeshuRaju 🧘‍♂️                                4
+prvsiyan                                      4
+Dmitry Abulkhanov                             4
+kawh1111                                      3
+Pizzaboi                                      2
+MAIDANG                                       2
+Baidalin Adilzhan [dsmlkz]                    2
+milos                                         2
+Zongao Bian                                   2
+Andrew Oscar                                  2
+Rishabh Bafna                                 2
+Alex Ahern                                    2
+Aamod06                                       2
+Vyas Senthilkumar                             2
+tiraJoon                                      2
+ANGOUAH                                       2
+Michael Rustad                                2
+Дворкин Евгений Владимирович                  1
+qwertykeypadapple                             1
+Kaliden Aiarys                                1
+manwithacat (Hedge Wizardry HW-15)            1
+manwithacat (friends composite assembly)      1
+Name: count, dtype: int64
+
+ n_sources
+n_sources
+1.0      1825
+2.0       572
+3.0       184
+5.0        89
+4.0        86
+6.0        60
+7.0        37
+8.0        31
+16.0       28
+9.0        27
+13.0       26
+18.0       20
+14.0       20
+15.0       17
+32.0       16
+23.0       13
+53.0       13
+36.0       13
+37.0       12
+20.0       10
+25.0        6
+28.0        6
+21.0        6
+10.0        5
+39.0        5
+30.0        4
+26.0        4
+17.0        4
+65.0        4
+12.0        3
+11.0        3
+46.0        3
+27.0        3
+22.0        3
+33.0        2
+41.0        2
+49.0        2
+43.0        2
+42.0        2
+38.0        1
+35.0        1
+44.0        1
+34.0        1
+19.0        1
+101.0       1
+31.0        1
+Name: count, dtype: int64
+
+ all_sources
+all_sources
+manwithacat/vqcc-apache-public-circuits                                                                            934
+manwithacat/vqcc-apache-public-circuits;manwithacat/vqcc-hedge-wizardry                                             62
+marculera/df-thc-merge-groups-before-dropping-them                                                                  53
+manwithacat/vqcc-hedge-wizardry                                                                                     43
+hermesrmtupinamba/notebook6c1f027398                                                                                37
+                                                                                                                  ... 
+ghazarosbarseghyan91/qcc-28-17-4-022-toffoli-chemistry-loaders;ghazarosbarseghyan91/vqcc-28-15096-best-per-task      1
+aiokajima/quantum-alex-2809486-reproduction-public;neoluxlee/vqcc-verified-portfolio-reproduce-20261116-v2           1
+xianyu3/vqcc-v52-asterios-invsqrt-20261114                                                                           1
+billedenfield/vqcc-generator-line-sources                                                                            1
+prvsiyan/vqcc-verified-best-of-circuits-1106a;rithvikredrouthu/qcc-milestone-generators                              1
+Name: count, Length: 604, dtype: int64
+
+ first_seen_scan
+first_seen_scan
+atlas-scan                         1283
+atlas-scan-5                        175
+atlas-scan-6                        137
+atlas-scan-4                        126
+qcc-atlas-dec-02                    114
+atlas-scan-2                        112
+atlas-scan-3                        104
+atlas-scan-8                         70
+qcc-atlas-dec-06                     70
+atlas-v2-output-scan-2026-11-14      68
+qcc-atlas-dec-07                     68
+qcc-atlas-dec-03                     65
+qcc-atlas-dec-04                     60
+atlas-v2-output-scan-2026-11-13      54
+qcc-atlas-dec-05                     54
+qcc-atlas-dec-11                     51
+qcc-atlas-dec-26                     51
+atlas-scan-7                         50
+qcc-atlas-dec-14                     47
+qcc-atlas-dec-09                     45
+qcc-atlas-dec-12                     45
+qcc-atlas-dec-10                     43
+qcc-atlas-dec-01                     36
+qcc-atlas-dec-18                     32
+qcc-atlas-dec-13                     31
+qcc-atlas-dec-19                     29
+atlas-v2-output-scan-2026-11-12      27
+qcc-atlas-dec-27                     23
+qcc-atlas-dec-29                     21
+qcc-atlas-dec-23                     15
+qcc-atlas-dec-17                     13
+qcc-atlas-dec-15                     13
+qcc-atlas-dec-08                     13
+qcc-atlas-dec-16                     12
+qcc-atlas-dec-25                     11
+qcc-atlas-dec-20                      6
+atlas-v2-output-scan-2026-11-11       1
+Name: count, dtype: int64
+
+ first_seen_date
+first_seen_date
+2026-11-12    1744
+2026-12-04     766
+2026-11-14      50
+2026-11-13      46
+Name: count, dtype: int64
+
+ licence
+licence
+apache-2.0    3064
+Apache-2.0     443
+cc0-1.0         16
+other           15
+unknown          9
+CC0-1.0          1
+Name: count, dtype: int64
+
+ licence_basis
+licence_basis
+Kaggle default licence of public notebooks and their outputs (Apache 2.0); not checked notebook by notebook    1649
+`kaggle datasets metadata manwithacat/vqcc-apache-public-circuits` (read 2026-11-12)                            791
+Apache 2.0 page footer recorded per notebook in the manwithacat/vqcc-apache-public-circuits manifest            558
+`kaggle datasets metadata manwithacat/vqcc-hedge-wizardry` (read 2026-12-04)                                     34
+`kaggle datasets metadata syed3000/vqcc-own-circuit-portfolio` (read 2026-12-04)                                 11
+`kaggle datasets metadata codrin18/vqcc-private-circuits` (read 2026-12-04)                                      10
+`kaggle datasets metadata prvsiyan/vqcc-verified-best-of-circuits-1106a` (read 2026-12-04)                        8
+`kaggle datasets metadata manwithacat/vqcc-private-dqi-candidates` (read 2026-12-04)                              3
+`kaggle datasets metadata suravimandalgmail/vqcc-chem-kit` (read 2026-12-04)                                      3
+`kaggle datasets metadata konradbhopenottaken/qcc-light-mu-selector-dqi` (read 2026-12-04)                        3
+`kaggle datasets metadata busyaprime/33-qcc-v8-members` (read 2026-12-04)                                         2
+`kaggle datasets metadata malachiwmoody/vqcc-lb-24-7928-public-circuits` (read 2026-12-04)                        2
+`kaggle datasets metadata nicks037/eigenos-quantum-vqcc-our-own-build` (read 2026-12-04)                          2
+`kaggle datasets metadata jezzlin/vqcc-6a16-adaptive-refit-1129` (read 2026-12-04)                                2
+`kaggle datasets metadata bigbag1983/vqcc-maoxin-v4-pack` (read 2026-12-04)                                       2
+`kaggle datasets metadata mliston/vqcc-milestone-generators-32-30740` (read 2026-12-04)                           2
+`kaggle datasets metadata heliosli/qcc-circuits-live` (read 2026-11-12)                                           1
+`kaggle datasets metadata ozertuu/quantum-sim-linalg-cache` (read 2026-11-12)                                     1
+`kaggle datasets metadata ahoirg/qcc-portfolio-gm-27-28999` (read 2026-12-04)                                     1
+`kaggle datasets metadata apihpih/qcc-lb25396-verified-portfolio` (read 2026-12-04)                               1
+`kaggle datasets metadata aslan007x/qcc-v4-chem` (read 2026-12-04)                                                1
+`kaggle datasets metadata aslan007x/qcc-v4-components` (read 2026-12-04)                                          1
+`kaggle datasets metadata atakanaldemir/qcc-shared-products-3317033` (read 2026-12-04)                            1
+`kaggle datasets metadata atakanaldemir/qcc-shared-products-phase-cleanup-20261124` (read 2026-12-04)             1
+`kaggle datasets metadata billedenfield/vqcc-generator-line-sources` (read 2026-12-04)                            1
+`kaggle datasets metadata cosmorin/qcc-31-67947-frontier-set` (read 2026-12-04)                                   1
+`kaggle datasets metadata evgendvorkin/proba-2` (read 2026-12-04)                                                 1
+`kaggle datasets metadata ghazarosbarseghyan91/vqcc-combo-candidates` (read 2026-12-04)                           1
+`kaggle datasets metadata kamodonald/dataset` (read 2026-12-04)                                                   1
+`kaggle datasets metadata prvsiyan/vqcc-frontier-components` (read 2026-12-04)                                    1
+`kaggle datasets metadata ratnachand/vqcc-verified-public-floor` (read 2026-12-04)                                1
+`kaggle datasets metadata rdaccel/qcc-33-13877-bundle-leotang09` (read 2026-12-04)                                1
+`kaggle datasets metadata rdaccel/qcc-33-25906-bundle-goodpjw2008` (read 2026-12-04)                              1
+`kaggle datasets metadata rdaccel/qcc-33-29012-bundle-goodpjw2008` (read 2026-12-04)                              1
+`kaggle datasets metadata rdaccel/qcc-33-31439-bundle-goodpjw2008` (read 2026-12-04)                              1
+`kaggle datasets metadata rdaccel/qcc-33-32790-bundle-areebbb` (read 2026-12-04)                                  1
+`kaggle datasets metadata rdaccel/qcc-33-40543-bundle-areebbb` (read 2026-12-04)                                  1
+`kaggle datasets metadata rithvikredrouthu/qcc-milestone-generators` (read 2026-12-04)                            1
+Name: count, dtype: int64
+
+ licence_source
+licence_source
+manwithacat/vqcc-apache-public-circuits                 790
+marculera/df-thc-merge-groups-before-dropping-them       75
+hermesrmtupinamba/notebook6c1f027398                     33
+manwithacat/vqcc-hedge-wizardry                          33
+kozykappa/quantum-ai-reproducible-verified-portfolio     32
+                                                       ... 
+ghazarosbarseghyan91/vqcc-31-69054-adversarial-step       1
+ranjeet258/qcc-final-verified-v31                         1
+ghazarosbarseghyan91/vqcc-33-10024-error-clusters         1
+zhuangbility/vqcc-v22-refit-b183                          1
+maoxin123/lb-25-303-combined-invsqrt-refit-chem           1
+Name: count, Length: 286, dtype: int64
+
+ included
+included
+True     2443
+False     163
+Name: count, dtype: int64
+
+ included_path
+included_path
+kmx/invsqrt/0104d1b44d73.kmx       1
+kmx/invsqrt/0110f36e39fa.kmx       1
+kmx/invsqrt/034c7c2a54d5.kmx       1
+kmx/invsqrt/04900d11e231.kmx       1
+kmx/invsqrt/0612d0791f05.kmx       1
+                                  ..
+factorizations/fd4d4d00e904.npz    1
+factorizations/ff3a6edbee2a.npz    1
+factorizations/ff5e05ee6b68.npz    1
+factorizations/ff9210109537.npz    1
+factorizations/ffd648f82bb3.npz    1
+Name: count, Length: 2443, dtype: int64
+
+ exclusion_reason
+exclusion_reason
+DQI circuits are too large for this dataset: metadata only, binary at the source       117
+no kmx text: found only by a v2 hash scan (no kickmix); the binary is at the source     34
+no source with a licence that allows redistribution                                      9
+the scan could not convert this file (kickmix failed to load in that scan run)           3
+Name: count, dtype: int64
+
+ verified_status
+verified_status
+PASS    19
+Name: count, dtype: int64
+
+ verified_score
+verified_score
+2.972370e+08    2
+2.975585e+08    2
+2.951279e+08    2
+7.867357e+04    1
+9.386336e+04    1
+9.355526e+04    1
+7.871953e+04    1
+3.752766e+11    1
+3.715696e+11    1
+3.715681e+11    1
+3.602099e+11    1
+3.735349e+11    1
+2.975575e+08    1
+2.949829e+08    1
+2.949842e+08    1
+2.949888e+08    1
+Name: count, dtype: int64
+
+ verified_toffoli_count
+verified_toffoli_count
+14856.000000     3
+14728.000000     3
+14840.000000     2
+14738.000000     2
+1478.750911      1
+1218.834293      1
+1213.865026      1
+1479.750041      1
+394116.880918    1
+392015.931846    1
+392014.350791    1
+382600.383203    1
+394089.435850    1
+Name: count, dtype: int64
+
+ verified_receipts
+verified_receipts
+out8 (qcc-dqi-readout-windows-portfolio)                                                                                                                                                                                                                                                                                                                                                                     3
+out23 (lb-25-367-verified-portfolio-dqi-readout-fix);out27 (qcc-25-449-best-portfolio-392k-dqi-splice);out29 (qcc-25-449-best-portfolio-392k-dqi-splice);out30 (qcc-25-449-best-portfolio-392k-dqi-splice)                                                                                                                                                                                                   2
+out33 (qcc-25-449-best-portfolio-392k-dqi-splice);out34 (qcc-25-449-best-portfolio-392k-dqi-splice);out35 (qcc-27-30-what-works-what-fails-and-why);out36 (qcc-27-30-what-works-what-fails-and-why)                                                                                                                                                                                                          2
+out40 (qcc-27-307-frontier-finer-chemistry-refit)                                                                                                                                                                                                                                                                                                                                                            1
+out21 (lb-25-367-verified-portfolio-dqi-readout-fix);out23 (lb-25-367-verified-portfolio-dqi-readout-fix);out27 (qcc-25-449-best-portfolio-392k-dqi-splice);out29 (qcc-25-449-best-portfolio-392k-dqi-splice);out30 (qcc-25-449-best-portfolio-392k-dqi-splice)                                                                                                                                              1
+out33 (qcc-25-449-best-portfolio-392k-dqi-splice);out34 (qcc-25-449-best-portfolio-392k-dqi-splice);out35 (qcc-27-30-what-works-what-fails-and-why);out36 (qcc-27-30-what-works-what-fails-and-why);out37 (qcc-27-307-frontier-finer-chemistry-refit);out38 (qcc-27-30-what-works-what-fails-and-why);out39 (qcc-27-307-frontier-finer-chemistry-refit)                                                      1
+out27 (qcc-25-449-best-portfolio-392k-dqi-splice)                                                                                                                                                                                                                                                                                                                                                            1
+out29 (qcc-25-449-best-portfolio-392k-dqi-splice);out30 (qcc-25-449-best-portfolio-392k-dqi-splice)                                                                                                                                                                                                                                                                                                          1
+out33 (qcc-25-449-best-portfolio-392k-dqi-splice);out34 (qcc-25-449-best-portfolio-392k-dqi-splice);out35 (qcc-27-30-what-works-what-fails-and-why);out36 (qcc-27-30-what-works-what-fails-and-why);out37 (qcc-27-307-frontier-finer-chemistry-refit);out38 (qcc-27-30-what-works-what-fails-and-why);out39 (qcc-27-307-frontier-finer-chemistry-refit);out40 (qcc-27-307-frontier-finer-chemistry-refit)    1
+out21 (lb-25-367-verified-portfolio-dqi-readout-fix);out23 (lb-25-367-verified-portfolio-dqi-readout-fix)                                                                                                                                                                                                                                                                                                    1
+out21 (lb-25-367-verified-portfolio-dqi-readout-fix)                                                                                                                                                                                                                                                                                                                                                         1
+out21 (lb-25-367-verified-portfolio-dqi-readout-fix);out8 (qcc-dqi-readout-windows-portfolio)                                                                                                                                                                                                                                                                                                                1
+out37 (qcc-27-307-frontier-finer-chemistry-refit);out38 (qcc-27-30-what-works-what-fails-and-why);out39 (qcc-27-307-frontier-finer-chemistry-refit);out40 (qcc-27-307-frontier-finer-chemistry-refit)                                                                                                                                                                                                        1
+out39 (qcc-27-307-frontier-finer-chemistry-refit)                                                                                                                                                                                                                                                                                                                                                            1
+out37 (qcc-27-307-frontier-finer-chemistry-refit);out38 (qcc-27-30-what-works-what-fails-and-why)                                                                                                                                                                                                                                                                                                            1
+Name: count, dtype: int64
+
+ family_id
+family_id
+adilshamim8__google-quantum-ai-101__14d5cc25eb3b                     1
+adilshamim8__google-quantum-ai-101__63778a2d2954                     1
+ahmedberatozer__quantum-ai-df-thc-group-compression__afe042b5ab87    1
+ahoirg__qcc-reproducible-circuit-portfolio__f5783ebcb0c3             1
+aiokajima__quantum-syed-own-reproduction-v3-public__c421b3231ca3     1
+                                                                    ..
+syed3000__vqcc-own-circuit-portfolio__set-35d19952cc03               1
+syed3000__vqcc-own-circuit-portfolio__set-e56affa766bb               1
+syed3000__vqcc-own-circuit-portfolio__ead5e12ace0d                   1
+syed3000__vqcc-own-circuit-portfolio__55bb6544cd05                   1
+syed3000__vqcc-own-circuit-portfolio__de3e92bae3cb                   1
+Name: count, Length: 569, dtype: int64
+
+ npz_sha12
+npz_sha12
+ddce9a5bd7d6                              5
+14d5cc25eb3b                              4
+f1667fb37005                              4
+703843d35a72                              4
+e9cffb841c4b                              3
+                                         ..
+8754097edbf5;c658a6b6e364                 1
+099bf1c40042;3845db847544;cb13a46208b0    1
+ead5e12ace0d                              1
+55bb6544cd05                              1
+de3e92bae3cb                              1
+Name: count, Length: 452, dtype: int64
+
+ n_loaders
+n_loaders
+15.0    467
+0.0      52
+19.0     10
+10.0      6
+25.0      6
+1.0       6
+8.0       5
+9.0       4
+11.0      3
+30.0      3
+4.0       2
+5.0       2
+2.0       1
+6.0       1
+3.0       1
+Name: count, dtype: int64
+
+ angle_ks
+angle_ks
+0;1;2;3;4;5;6;7;8;9;10;11;12;13;14                                       467
+0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18                            10
+0;1;2;3;4;5;6;7;8;9                                                        6
+0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24           6
+0;1;2;3;4;5;6;7                                                            5
+0;1;2;3;4;5;6;7;8                                                          4
+14                                                                         3
+0;0;1;1;2;2;3;3;4;4;5;5;6;6;7;7;8;8;9;9;10;10;11;11;12;12;13;13;14;14      3
+0;1;2;3;4;5;6;7;8;9;10                                                     2
+0;1;2;3;4                                                                  2
+4;5;6;7;8;9;10;11;12;13;14                                                 1
+0;1;2;3                                                                    1
+11                                                                         1
+12                                                                         1
+8                                                                          1
+0;1                                                                        1
+0;1;3;4                                                                    1
+0;1;2;3;4;5                                                                1
+3;4;5                                                                      1
+Name: count, dtype: int64
+
+ loader_sha12s
+loader_sha12s
+0:9c31da0c1d04;1:39b8d10098be;2:2e8dfdeb69c4;3:13817cf8d36e;4:8dce8f4a3809;5:42cf7d76ef0f;6:7fd7bd333b14;7:809a775b9883;8:42d0deb37698;9:f1c49e7cf8e4;10:e75f6b0685d7;11:773e54f6f0d7;12:d86ca7ddd984;13:50d82cf65116;14:ae2070998e31    31
+0:d3aab7479fe3;1:4595e5dcc982;2:77dec28c5ebf;3:8e137a014a13;4:d9f2a0d73914;5:bd0886bb6c3d;6:12c0c6f92d70;7:93dc9742392a;8:d43bd96b88e6;9:a5960a572c39;10:f28f2ead2b7e;11:7b9094ddc215;12:d49dfbfdb8cf;13:cb7e48a70293;14:07fcdcb75d3a    25
+0:8b698f14b339;1:0d16c5108e48;2:b7b73491d3ae;3:c2437ad406d3;4:0df35ae1cb26;5:a9a649997bf0;6:715673382c49;7:31e004f932d4;8:046ac97b8c6a;9:10c37a55ab90;10:e2668bf5666c;11:5f69f385cb20;12:f86995a0ea19;13:4390c8114e19;14:9e596deb120f    15
+0:f5edd89038c4;1:0022d6b17fa7;2:e6b62ad9444b;3:6621eac21cdd;4:15a2330bf1c0;5:7807ab5702bc;6:29bf1b510363;7:b7724a543b5c;8:7d534d593329;9:9d40a82c915f;10:4ad6d88632e1;11:3ace884bffd5;12:21c479b4f8db;13:88502ccdbb21;14:0c795ad24357    14
+0:37fef3606166;1:ece608d4e43a;2:5c4dbb1341e8;3:79fe9344c784;4:569a8a534b02;5:cf9d3307ce77;6:9ceabedcbce3;7:302b9f2df17a;8:74b40540e01c;9:c9d692b4525d;10:dbe953792cfb;11:9cee6618570d;12:d83cf4680008;13:4e78549ecca1;14:72e5a8df32a8    10
+                                                                                                                                                                                                                                         ..
+0:e7fb4c499bf2;1:a19a4ed3b1f2;2:f40846ba337d;3:98e0e221dca4;4:471cd8153570;5:a6b94471064c;6:1058048b0247;7:9e0b2182beee;8:7f761462e0de;9:5298314defe5;10:6eb67bbdce1e;11:71f078bc607d;12:a5a74fa106eb;13:605f81430a30;14:4e7c0a3730cb     1
+0:d3aab7479fe3;1:4595e5dcc982;2:77dec28c5ebf;3:8e137a014a13;4:5be86f06ebf8;5:e09735703ca3;6:3d69e4aa2499;7:761b97c55755;8:2234e67a08a4;9:bfb0e746c4f1;10:364c3d05e672;11:f07d5d977dc0;12:441b0a40fbb1;13:bcefedd774ec;14:8deb8a9b37e1     1
+14:35baf5750fc8                                                                                                                                                                                                                           1
+14:5b9ad036220c                                                                                                                                                                                                                           1
+0:ed0e37917eb8;1:3369961bc4bb;2:77e761779549;3:873dffe724f6;4:bda33d0f62f3;5:550fc63afc2f;6:cf18f63d18f5;7:e10ae07b2bb8;8:2d461781aa71;9:7605223c9c66;10:cad76ad08b8e;11:f86245868393;12:9d7e45e900d7;13:5e078606d3c3;14:6fb669a4758d     1
+Name: count, Length: 193, dtype: int64
+
+ qubits_max
+qubits_max
+128.0    369
+126.0     89
+119.0      6
+127.0      6
+123.0      6
+125.0      3
+122.0      3
+121.0      2
+124.0      2
+106.0      1
+117.0      1
+111.0      1
+107.0      1
+Name: count, dtype: int64
+
+ toffoli_static_sum
+toffoli_static_sum
+4168.0    38
+4152.0    27
+3304.0    20
+4746.0    19
+3225.0    14
+          ..
+4288.0     1
+4342.0     1
+4343.0     1
+4207.0     1
+4029.0     1
+Name: count, Length: 146, dtype: int64
+
+ ops_sum
+ops_sum
+580308.0    31
+581600.0    25
+689060.0    15
+587606.0    14
+581599.0    10
+            ..
+605943.0     1
+587996.0     1
+37821.0      1
+17684.0      1
+293590.0     1
+Name: count, Length: 184, dtype: int64
+
+ loaders_included
+loaders_included
+15.0    446
+0.0      72
+19.0     10
+14.0      7
+10.0      6
+25.0      6
+1.0       6
+8.0       5
+9.0       4
+11.0      3
+4.0       1
+30.0      1
+6.0       1
+3.0       1
+Name: count, dtype: int64
+
+ factorization_included
+factorization_included
+True     550
+False     19
+Name: count, dtype: int64
+
+ complete_in_atlas
+complete_in_atlas
+True     474
+False     95
+Name: count, dtype: int64
+
+ verified_lambda_eff
+verified_lambda_eff
+46.907378    2
+46.907537    2
+46.896866    2
+46.907383    1
+46.905646    1
+46.905863    1
+46.906590    1
+Name: count, dtype: int64
+
+ verified_num_qubits
+verified_num_qubits
+427.0    10
+Name: count, dtype: int64
+
+ source_notebook_url
+source_notebook_url
+https://www.kaggle.com/code/dmitriigluzdov/quantum-circuit-compilation-from-source       31
+https://www.kaggle.com/code/heliosli/the-dataset-is-public-now-enjoy                     28
+https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits                       21
+https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression           20
+https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio           16
+                                                                                         ..
+https://www.kaggle.com/code/somejoint/quantum-circuits-22-67-local-gm-full-xor-chem       1
+https://www.kaggle.com/code/vyassenthilkumar/verified-assembly-of-public-qcc-circuits     1
+https://www.kaggle.com/code/manwithacat/the-real-150k-was-the-friends-we-made             1
+https://www.kaggle.com/code/avazaku/column-epigraph-889-qubit-dqi                         1
+https://www.kaggle.com/code/rdaccel/qcc-25-29657-reproduction-busyaprime                  1
+Name: count, Length: 145, dtype: int64
+
+ notebook_title
+notebook_title
+Quantum Circuit Compilation from Source    31
+The dataset is public now. Enjoy!⭐⭐⭐       27
+LB 22.99 | invsqrt 101 - 62 qubits         21
+Quantum AI - DF-THC Group Compression      20
+QCC ladder parts                           14
+                                           ..
+The Real $150K Was the Friends We Made      1
+The dataset is public now. Enjoy!           1
+Full-XOR Chemistry | No Borrowed Bits       1
+Column Epigraph + 889-Qubit DQI             1
+QCC 25.29657 reproduction (busyaprime)      1
+Name: count, Length: 149, dtype: int64
+
+ source_notebook_version
+source_notebook_version
+1                                60
+2                                41
+3                                28
+4                                22
+8                                22
+                                 ..
+37                                1
+68                                1
+102                               1
+60                                1
+42 (scanned 2026-11-11 10:36)     1
+Name: count, Length: 67, dtype: int64
+
+ release_date
+release_date
+2026-10-28          23
+2026-10-27          20
+2026-10-27 02:12     9
+2026-10-26           8
+2026-10-30 00:47     5
+                    ..
+2026-10-31 21:17     1
+2026-11-09 13:10     1
+2026-11-11 09:16     1
+2026-11-07 06:41     1
+2026-11-01 13:21     1
+Name: count, Length: 308, dtype: int64
+
+ local_task_score
+local_task_score
+2.996731e+08    3
+2.994542e+08    2
+3.398616e+08    2
+3.136790e+08    2
+3.388796e+08    2
+               ..
+3.041840e+08    1
+2.996624e+08    1
+2.989629e+08    1
+2.996666e+08    1
+3.269020e+08    1
+Name: count, Length: 431, dtype: int64
+
+ local_score_tier
+local_score_tier
+local official verifier, default salt    444
+Name: count, dtype: int64
+
+ local_report_sha256
+local_report_sha256
+a75b9dc454aa1e5a5ddd0fe724247761fa3358d87e4fd06c4c48c4e3dc76a006    1
+c905e36398712860cd699b46712caa327a3e0942f5b97e7ac20103a52bf115c1    1
+7a7b0ea9a24a3d69b7f7ecdd9b1246fff27a63fff4df18ff249fb59a5d778a90    1
+f7941058565a94aa3fd237b2857624092372c3fe29e8446d6d4dbfb49426e639    1
+655615f33a3d333579a61b73b1e5e9bb1d0eb065502a0702132860c18740b43f    1
+                                                                   ..
+f94f931d08516db6145d6ea3f0e8fcbfb95e5fb0eec1b9e0bc41ac9d577253bf    1
+4b98ba0a81b28a48b2c280dd25773f272829391da33cf76f1d348179703fa297    1
+517de0ea4afe999fdd7d82e37a09ea2010c80876dc70c9d6770cf9fc66f42b9c    1
+a634c8f8c7c68d1a4bf8e4d4b94af9b234f5489a0e6290ac7fc43afb48b65489    1
+128d818803fd9cee2a148ea6810fed7ac0be3dd288c006202119e190c9e10e03    1
+Name: count, Length: 444, dtype: int64
+
+ licence_evidence
+licence_evidence
+https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio: notebook public; page footer read 2026-10-28: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)          9
+https://www.kaggle.com/datasets/mrmeows/qcc-1375-open-circuits: dataset public; licence in the dataset metadata (version 8) read 2026-10-31: Apache-2.0 (confirmed per dataset by the owner flag after reading the dataset page)    9
+https://www.kaggle.com/code/dmitriigluzdov/quantum-circuit-compilation-from-source: notebook public; page footer read 2026-10-29: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)      7
+https://www.kaggle.com/code/dmitriigluzdov/quantum-circuit-compilation-from-source: notebook public; page footer read 2026-10-30: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)      6
+https://www.kaggle.com/code/syed3000/vqcc-24-43-portfolio: notebook public; page footer read 2026-11-03: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)                               6
+                                                                                                                                                                                                                                   ..
+https://www.kaggle.com/code/avazaku/column-epigraph-889-qubit-dqi: notebook public; page footer read 2026-10-31: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)                       1
+https://www.kaggle.com/code/pablodiegoo/google-quantum-compilation-starter-notebook: notebook public; page footer read 2026-10-30: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)     1
+https://www.kaggle.com/code/pablodiegoo/google-quantum-compilation-starter-notebook: notebook public; page footer read 2026-11-09: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)     1
+https://www.kaggle.com/code/rdaccel/qcc-25-29657-reproduction-busyaprime: notebook public; page footer read 2026-11-11: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)                1
+https://www.kaggle.com/code/syed3000/vqcc-own-circuit-portfolio-notebook: notebook public; page footer read 2026-11-07: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)                1
+Name: count, Length: 252, dtype: int64
+
+ first_seen
+first_seen
+2026-10-28    66
+2026-10-31    45
+2026-11-04    43
+2026-10-29    42
+2026-10-30    41
+2026-11-03    35
+2026-11-02    27
+2026-11-01    24
+2026-11-05    22
+2026-11-07    22
+2026-11-06    21
+2026-11-11    16
+2026-11-10    15
+2026-11-09    13
+2026-11-08    12
+Name: count, dtype: int64
+
+ also_found_in
+also_found_in
+https://www.kaggle.com/code/nilanjansaha123/auto-portfolio-drop-in-best-of-all-circuits                                                                                   15
+https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio                                                                                             7
+https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits                                                                                                         7
+https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio;https://www.kaggle.com/code/nilanjansaha123/auto-portfolio-drop-in-best-of-all-circuits     5
+https://www.kaggle.com/code/nilanjansaha123/21-87-fused-dqi-c46-chemistry-gold;https://www.kaggle.com/code/nilanjansaha123/auto-portfolio-drop-in-best-of-all-circuits     4
+                                                                                                                                                                          ..
+https://www.kaggle.com/code/somejoint/quantum-circuits-24-65-local-gm-chem-refit                                                                                           1
+https://www.kaggle.com/code/dishantvaswani/google-quantum-compilation-starter-notebook                                                                                     1
+https://www.kaggle.com/code/nilanjansaha123/21-87-fused-dqi-c46-chemistry-gold;https://www.kaggle.com/code/alexchilton/22-57-lb-verified-three-task-portfolio              1
+https://www.kaggle.com/datasets/jessehermes840/tuannm3812-chem-screen-both-configs                                                                                         1
+https://www.kaggle.com/code/samanyu1808/credited-public-portfolio-syed-release                                                                                             1
+Name: count, Length: 182, dtype: int64
+
+ output_path
+output_path
+submission.zip:dfthcsos            230
+submission.zip:dqi.kmb              73
+submission.zip:invsqrt.kmb          43
+invsqrt.kmb                         10
+dqi.kmb                              6
+                                  ... 
+dfthcsos_3                           1
+public/dfthcsos                      1
+dfthcsos_4                           1
+cache/dft_b3087d49edba/dfthcsos      1
+dfthcsos-35a5c8fb/dfthcsos           1
+Name: count, Length: 79, dtype: int64
+
+ notes
+notes
+First seen in leotang09/vqcc-t7421-submission v17 (Apache-2.0), which credits Alex Chilton's 2026-11-04T15 version; alexchilton's own notebook licence check is still pending                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       1
+Dataset yoyobar/qcc-local-sota-20261031 v3 (2026-10-31 07:00 UTC) and notebook yoyobar/lb-22-99-invsqrt-101-62-qubits v9, labelled 'Q888 norm spill with gi8 pole omission', parent af180f734f78 (author's registry). Our 48 draws (sweep-0..47 @ 40fa4ebf): the same 12 failing draws / 12 shots as af180, cheaper on all 48; no extra failure seen from the omitted branch, which the author also says is not guaranteed on future salts. Not our HW-01 release-and-recompute and not our in-place multiply (C1); the pole cut is the same kind of cut as our Quantum Voodoo v2 pole g8/g9 cuts, which the author's credits do not cite (no evidence it was derived from them)    1
+From Syed Asad Ali's notebook vqcc-own-circuit-portfolio-notebook v10 (methods section), which also credits measurement-based erasure and conditionally clean AND ladders (Khattar and Gidney, 2024) and exact product caching. 7b6cbb92a797 (Atakan Aldemir's 17-product reuse) was built on the same decoder. Our ranking: local 48-draw sweep                                                                                                                                                                                                                                                                                                                                    1
+Quantum Voodoo notebook v4 (2026-10-30 13:52 UTC); board 23.13505 in a portfolio. A 24-bit zero entering the inverse lost the pole in 11 of 13 failing shots of 40fa4ebf; one new failing shot in 48 draws is the priced cost of the dropped poles                                                                                                                                                                                                                                                                                                                                                                                                                                  1
+Origin: notebook busyaprime/23-906-local-gm-exact-product-caching-892q-dqi v12 (Apache-2.0; dataset busyaprime/33-qcc-v8-members). First seen by our scan in seshurajup/quantum-circuits-3-tasks-lb-19-2629 v35 (2026-11-01 19:18 UTC), which credits busyaprime. Our 48 draws (sweep-0..47 @ 40fa4ebf). Evidence outputs/local-portfolio-dqi-3779-vs-b7ca-2026-11-01/                                                                                                                                                                                                                                                                                                              1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ..
+First seen in syed3000/vqcc-own-circuit-portfolio-notebook v4 (Apache-2.0); new word table (parts ledger NEW_WORD_TABLE); npz has no brot field, so the scan's refit diagnosis did not run                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          1
+Assembly 5e9e5d94 per alexchilton's 24-94-lb-verified-three-task-portfolio (v138), which confirms the parts by bytes; Lera's NOTICE lists the further public work the build rests on. First seen by our scan in ranjeet258/qcc-final-verified-portfolio v11                                                                                                                                                                                                                                                                                                                                                                                                                         1
+First seen in syed3000/vqcc-own-circuit-portfolio v3 (dataset, 2026-11-04 21:27 UTC) and notebook vqcc-own-circuit-portfolio-notebook v3 (21:28 UTC), Apache-2.0; reused in kirilltym/quantum-compilation-19 v4 (21:44 UTC)                                                                                                                                                                                                                                                                                                                                                                                                                                                         1
+All 15 angle files byte-identical to 0c646d2c5930 (heliosli, 08:25, 1 h 18 min earlier); the change is the weights in submission.npz; parts ledger: weights-only on T00; 430 qubits                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 1
+Notebook heliosli/the-dataset-is-public-now-enjoy v36 (2026-11-01 13:21 UTC), successor to 0d75ed93ce40 (v35); same credit line as v34                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              1
+Name: count, Length: 121, dtype: int64
+
+ core_design
+core_design
+R = 8, B = 143, C = 60 factorization on Atakan Aldemir's word table                                                                                                                                                                                                                                            10
+SomeJoint's DQI decoder lineage, 888 qubits                                                                                                                                                                                                                                                                     6
+62-qubit inverse square root                                                                                                                                                                                                                                                                                    3
+Lera's compact-groups DF-THC at (R, B, C) = (9, 143, 40), 8-bit words; angle loaders as Lera's                                                                                                                                                                                                                  3
+Syed Asad Ali's 8 x 143 x 44 DF-THC table with his 15 angle loaders, unchanged                                                                                                                                                                                                                                  3
+                                                                                                                                                                                                                                                                                                               ..
+Lera's compact-groups DF-THC at (R, B, C) = (9, 143, 42), 8-bit words with a coded bit 0, seeded from the Hamiltonian (pivoted-Cholesky leaves clustered by orbital) and fitted at the scoring shape                                                                                                            1
+Lera's compact-groups DF-THC family at (R, B, C) = (9, 143, 43), 8-bit words and 15 angle loaders unchanged                                                                                                                                                                                                     1
+a new 8 × 143 × 44 table from Syed Asad Ali's own continuous fit and lattice-aware rounding, their own loader compiler (4,229 Toffolis per pass; bit 7 carries helpers instead of being borrowed) and a weight refit at fixed words (credited by the author to Heliosli's v60 for refitting up to the gate)     1
+Lera's DF-THC (8, 143, 44) table with codes on the XOR of five words (dataset marculera/dfthc-c44-build)                                                                                                                                                                                                        1
+new (8, 143, 45) word table from Syed Asad Ali's own fit and rounding, with new loaders for all 15 slots (282 / 297 Toffolis per pass, per the release notes) and new weights                                                                                                                                   1
+Name: count, Length: 85, dtype: int64
+
+ R
+R
+8.0     169
+9.0      80
+10.0     25
+4.0       6
+65.0      4
+Name: count, dtype: int64
+
+ B
+B
+143.0    249
+129.0     24
+60.0       4
+255.0      3
+303.0      2
+333.0      1
+120.0      1
+Name: count, dtype: int64
+
+ C
+C
+60.0     88
+44.0     55
+40.0     49
+45.0     29
+39.0     17
+46.0     10
+59.0      8
+43.0      8
+42.0      6
+62.0      6
+128.0     5
+120.0     1
+54.0      1
+30.0      1
+Name: count, dtype: int64
+
+ J
+Series([], Name: count, dtype: int64)
+
+ brot
+brot
+8.0     279
+12.0      3
+10.0      2
+Name: count, dtype: int64
+
+ KEEP_BITS
+KEEP_BITS
+10.0    284
+Name: count, dtype: int64
+
+ error_1_mHa
+error_1_mHa
+19.999990    4
+15.245174    4
+19.997600    3
+19.999450    3
+20.000000    3
+            ..
+15.829993    1
+10.614326    1
+19.999000    1
+19.999800    1
+20.000000    1
+Name: count, Length: 219, dtype: int64
+
+ error_2_mHa
+error_2_mHa
+19.999998    5
+19.999450    4
+19.999990    4
+19.999650    4
+19.997600    3
+            ..
+19.998806    1
+19.980631    1
+20.000000    1
+19.999800    1
+20.000000    1
+Name: count, Length: 208, dtype: int64
+
+ Lambda
+Lambda
+282.809656    4
+284.450683    4
+304.023073    3
+303.791176    3
+282.774733    3
+             ..
+282.980193    1
+282.797487    1
+282.964533    1
+282.955825    1
+282.953228    1
+Name: count, Length: 220, dtype: int64
+
+ E_gap
+E_gap
+3.914899    20
+3.914899    10
+3.914914     8
+3.914898     8
+3.914899     6
+            ..
+3.914899     1
+3.914898     1
+3.915089     1
+3.914898     1
+3.914898     1
+Name: count, Length: 149, dtype: int64
+
+ lambda_eff
+lambda_eff
+46.893662    4
+47.030477    4
+48.632428    3
+48.613752    3
+46.890746    3
+            ..
+46.907898    1
+46.892646    1
+46.906590    1
+46.905863    1
+46.905646    1
+Name: count, Length: 220, dtype: int64
+
+ T_total
+T_total
+16266.0    38
+14966.0    27
+16233.0    18
+14926.0    10
+16306.0     8
+           ..
+14920.0     1
+16304.0     1
+72408.0     1
+14908.0     1
+15779.0     1
+Name: count, Length: 83, dtype: int64
+
+ T_angles
+T_angles
+8336.0     38
+8304.0     27
+9492.0     18
+8264.0     10
+8376.0      8
+           ..
+8258.0      1
+8374.0      1
+63614.0     1
+8246.0      1
+9038.0      1
+Name: count, Length: 81, dtype: int64
+
+ Q_total
+Q_total
+430.0    85
+427.0    84
+428.0    80
+431.0    13
+423.0    10
+429.0     3
+448.0     3
+742.0     2
+730.0     1
+690.0     1
+415.0     1
+681.0     1
+Name: count, dtype: int64
+
+ factorization_path
+factorization_path
+factorizations/004d3c3d0ae4.npz    1
+factorizations/024d6448b9c2.npz    1
+factorizations/02f8f7d9d75a.npz    1
+factorizations/04011855be3d.npz    1
+factorizations/0418007f2646.npz    1
+                                  ..
+factorizations/fa12f4220869.npz    1
+factorizations/fb3924219614.npz    1
+factorizations/fe5de9128c44.npz    1
+factorizations/fe6a58b57417.npz    1
+factorizations/ffcc1ee812ac.npz    1
+Name: count, Length: 284, dtype: int64
+
+ factorization_sha256
+factorization_sha256
+f1667fb3700505732f0eb7d631d2982b3a4d6ed6c59a76cacd5491346aa9c0d4    4
+269748881416be58de2519d2f375dcc9b39c8a2069b65afb9d8156516bfe1ed4    3
+4f78b7b841745c42bb14d92e55a0ba5a9a035c752b9d7a715997395eb4729bdf    3
+91d0ad2554e0c039ad8268b810812dab03110ca671bbdb65976dc6f82abd909b    3
+8229861b3ee22316e144c900737dfc54f7a30ea88de77ff5391f3375d050fa87    3
+                                                                   ..
+0771228a6375d8df22391bf4818f193da6faf0758807b85f20460d356950741a    1
+7d1cef49e0517248b8c20bfa9287bb2f4d3b32b2068e4d7df55d95b355af9b5b    1
+4ded2d6bbdb16a7671255f324ebc37532b5686b32227538fa3d85513f4e9a5c4    1
+af8085fb1068deb81433b367d5141a43920072b4cc9a0bc2dcb4509e4877ba06    1
+c421b3231ca3bf953be4990f5dddc9165ef1a47410991f8cb9b2e20e073193de    1
+Name: count, Length: 225, dtype: int64
+
+ core_author
+core_author
+SomeJoint (Agniv Banerjee's team)                                                                                                                                                                10
+Syed Asad Ali (table and loaders; marculera's DF-THC pipeline, Özer's progressive rounding)                                                                                                       4
+mrmeows                                                                                                                                                                                           3
+Syed Asad Ali (invsqrt v11 on the mrmeows -> busyaprime -> yoyobar line)                                                                                                                          3
+Heliosli (table weights), on Lera's (marculera) second (9, 143, 40) factorization and angle circuits                                                                                              3
+                                                                                                                                                                                                 ..
+Isabe11aM00re: weights; factorization family and word table as 4eabe756bc36 (Ahmed Berat Özer's weights on Atakan Aldemir's word table 4e3c8f079137); loaders reused (byte-identical)             1
+Syed Asad Ali (own (8, 143, 44) word table, loaders and weights; notebook vqcc-own-circuit-portfolio-notebook v4)                                                                                 1
+Lera (marculera): (8, 143, 44) table, angle words and loaders 0 and 4-14; maoxin123: loaders 1-3; prvsiyan: weights refit from Atakan Aldemir's V5 weights                                        1
+Syed Asad Ali (own fit and rounding of an (8, 143, 45) word table, all 15 angle loaders and weights; dataset vqcc-own-circuit-portfolio v3 / notebook vqcc-own-circuit-portfolio-notebook v3)     1
+SomeJoint (Agniv Banerjee's team): word table; loaders by heliosli (0c646d2c5930, 16,276 Toffolis); weights by Ahmed Berat Özer                                                                   1
+Name: count, Length: 100, dtype: int64
+
+ change_summary
+change_summary
+891 Q; 48-draw expected cost 3.7566e11 vs 3.7568e11 for fd0ef09efd45 (-0.007%, fast rank confirmed by the 48-draw sweep)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             1
+889 to 888 on af180f734f78 by (1) omitting the gi = 8 [D = 0] pole branch (extract's 24-bit zero test and 24 pole-controlled CSWAPs deleted; unextract's pole recompute and a 13,274-op block deleted): a measured-risk deletion, the hold NR-0130 found information-bearing is dropped, not released; (2) 'norm spill': af180's existing measurement-based uncomputation of the 24-bit product (24 HMR, 1,815 CZ phase corrections) moved up to right after the product; (3) one cached phase-inverse bit recomputed with 4 Toffolis at each of 56 reverse levels. Static Toffolis -104, mean +36.6 per shot; 48-draw mean cost -0.216% vs af180    1
+new here: a measurement peephole (14 Toffolis whose target is X-measured become a measurement plus a conditional CZ) and caching of products equal as Boolean functions; 48-draw expected cost -0.011% vs 7b6cbb92a797                                                                                                                                                                                                                                                                                                                                                                                                                               1
+chance-zero failure fix: groups 4-7 rebuilt as homogeneous chains with dropped poles; -1,460 Toffolis, failing draws 13/48 to 6/48                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   1
+exact product caching: repeated AND products kept on provably idle wires, later uses turned into CNOTs, copies cleared by measurement-based uncomputation (2,364 chains chosen by an exact linear program; plus 12 self-uncompute Toffolis replaced by measurement-based uncomputation); 2,811 static Toffolis removed, mean 402,772 to 400,147 per shot at 892 qubits. 48-draw mean cost 379,530,489,015 = -0.652% vs b7ca9bce749d on every draw, same 7 failing shots                                                                                                                                                                              1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ..
+lambda_eff 46.893662, 15,120 Toffolis, 427 Q; cost 302,756,736.86, -0.365% vs aba448aeadb5 and -0.311% vs our Hedge Wizardry HW-23 (303,694,816.97)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  1
+Heliosli's assembly of four public parts: Lera's loaders 4-6 as updated 2026-11-10 21:46 UTC, maoxin123's 290-Toffoli loaders 1-3, prvsiyan's W and H2_I; 427 Q, T 14,908, lambda_eff 46.90764, cost 298,600,703.93, -0.136% vs b0cc7e3c3f88                                                                                                                                                                                                                                                                                                                                                                                                         1
+lambda_eff 47.019778 (vs 47.184697 for a344f422f2e0), 15,321 Toffolis (vs 15,347), 427 Q; cost 307,606,537.91, -0.518% vs a344f422f2e0 and -0.323% vs our Hedge Wizardry HW-18 (308,604,860.13)                                                                                                                                                                                                                                                                                                                                                                                                                                                      1
+new weights (lambda_eff 48.6138 to 48.5898) on heliosli's 16,276-Toffoli loaders: cost -0.111% vs 9fd505c2ac47                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       1
+weights only on Lera's C40 (word table and angle loaders unchanged, lambda_eff 47.0447 to 47.0401): cost -0.010% vs 6db44d399309 (10.2648x the reference)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            1
+Name: count, Length: 121, dtype: int64
+
+ public_since
+public_since
+2026-10-27 02:12    9
+2026-11-10 17:57    4
+2026-11-05 22:43    3
+2026-10-31 15:48    3
+2026-11-02 09:10    3
+                   ..
+2026-10-31 21:17    1
+2026-11-09 13:10    1
+2026-11-11 09:16    1
+2026-11-07 06:41    1
+2026-11-01 13:21    1
+Name: count, Length: 234, dtype: int64
+
+ first_known
+first_known
+2026-11-08 08:36    1
+Name: count, dtype: int64
+
+ disclosure
+disclosure
+live             300
+late               1
+republication      1
+Name: count, dtype: int64
+
+ dqi_zero_failure_cost
+dqi_zero_failure_cost
+4.521108e+11    1
+3.790621e+11    1
+2.297096e+12    1
+3.753752e+11    1
+3.795386e+11    1
+               ..
+4.421215e+11    1
+3.870592e+11    1
+3.753762e+11    1
+3.753602e+11    1
+3.982690e+11    1
+Name: count, Length: 87, dtype: int64
+
+ dqi_expected_cost
+dqi_expected_cost
+3.756960e+11    2
+3.793161e+11    1
+3.756971e+11    1
+3.797931e+11    1
+3.776240e+11    1
+3.750944e+11    1
+3.756569e+11    1
+3.989012e+11    1
+3.750356e+11    1
+3.750725e+11    1
+3.750612e+11    1
+3.755074e+11    1
+3.795305e+11    1
+3.943970e+11    1
+3.751657e+11    1
+3.776232e+11    1
+3.750573e+11    1
+3.793626e+11    1
+3.750117e+11    1
+3.793683e+11    1
+4.022936e+11    1
+3.793275e+11    1
+3.828336e+11    1
+4.027278e+11    1
+3.756968e+11    1
+3.750934e+11    1
+3.750744e+11    1
+3.750783e+11    1
+3.793462e+11    1
+3.750731e+11    1
+3.750775e+11    1
+3.793617e+11    1
+3.938406e+11    1
+3.793626e+11    1
+3.755065e+11    1
+3.997656e+11    1
+3.750906e+11    1
+3.750554e+11    1
+3.820202e+11    1
+3.756437e+11    1
+3.838068e+11    1
+3.813426e+11    1
+3.741666e+11    1
+3.750908e+11    1
+3.776222e+11    1
+3.988485e+11    1
+3.776259e+11    1
+3.756962e+11    1
+3.750964e+11    1
+3.750567e+11    1
+3.873186e+11    1
+3.756994e+11    1
+3.756834e+11    1
+3.987263e+11    1
+Name: count, dtype: int64
+
+ dqi_expected_basis
+dqi_expected_basis
+48-draw sweep                                        37
+fast rank N=16 vs fc3ba81614e1, precondition PASS     5
+fast rank N=16 vs 2c94a1d57125, precondition PASS     5
+96-draw sweep                                         3
+fast rank N=16 vs e3928244a1c1, precondition PASS     3
+fast rank N=16 vs 7b6cbb92a797, precondition PASS     2
+Name: count, dtype: int64
+
+ source_ref
+source_ref
+heliosli/qcc-circuits-live                             1
+manwithacat/vqcc-apache-public-circuits                1
+ozertuu/quantum-sim-linalg-cache                       1
+adilshamim8/google-quantum-ai-101                      1
+ahmedberatozer/quantum-ai-df-thc-group-compression     1
+                                                      ..
+zhuangbility/qcc-v18-dead-word-refit                   1
+zhuangbility/qcc-v23-our-refit-b183c793-lb-33-25737    1
+zhuangbility/vqcc-v18-refit                            1
+zhuangbility/vqcc-v22-refit-b183                       1
+znidhal/verifiable-quantum-circuit-compilation         1
+Name: count, Length: 498, dtype: int64
+
+ source_type
+source_type
+notebook    462
+dataset      36
+Name: count, dtype: int64
+
+ owner
+owner
+ghazarosbarseghyan91    28
+rdaccel                 21
+kawh1111                14
+maoxin123               13
+aiokajima               12
+                        ..
+tonylica                 1
+tuantran225              1
+vumaniacom               1
+yatinintelligence        1
+znidhal                  1
+Name: count, Length: 196, dtype: int64
+
+ slug
+slug
+qcc-gap-3-residue-repair-and-c43-native-compiler    2
+quantum-circuit-compilation-from-source             2
+verifiable-quantum-circuit-compilation              2
+google-quantum-compilation-starter-notebook         2
+quantum-ai-fast-runner-starter-notebook             2
+                                                   ..
+qcc-v17-loaders-and-our-refit-lb-33-21180           1
+qcc-v18-dead-word-refit                             1
+qcc-v23-our-refit-b183c793-lb-33-25737              1
+vqcc-v18-refit                                      1
+vqcc-v22-refit-b183                                 1
+Name: count, Length: 493, dtype: int64
+
+ url
+url
+https://www.kaggle.com/datasets/heliosli/qcc-circuits-live                         1
+https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits            1
+https://www.kaggle.com/datasets/ozertuu/quantum-sim-linalg-cache                   1
+https://www.kaggle.com/code/adilshamim8/google-quantum-ai-101                      1
+https://www.kaggle.com/code/ahmedberatozer/quantum-ai-df-thc-group-compression     1
+                                                                                  ..
+https://www.kaggle.com/code/zhuangbility/qcc-v18-dead-word-refit                   1
+https://www.kaggle.com/code/zhuangbility/qcc-v23-our-refit-b183c793-lb-33-25737    1
+https://www.kaggle.com/code/zhuangbility/vqcc-v18-refit                            1
+https://www.kaggle.com/code/zhuangbility/vqcc-v22-refit-b183                       1
+https://www.kaggle.com/code/znidhal/verifiable-quantum-circuit-compilation         1
+Name: count, Length: 498, dtype: int64
+
+ scans
+scans
+qcc-atlas-dec-07                                                                    19
+qcc-atlas-dec-11                                                                    18
+qcc-atlas-dec-06                                                                    18
+qcc-atlas-dec-01                                                                    18
+qcc-atlas-dec-16                                                                    17
+                                                                                    ..
+atlas-scan-7;qcc-atlas-dec-16                                                        1
+atlas-v2-output-scan-2026-11-13;atlas-v2-output-scan-2026-11-14;qcc-atlas-dec-17     1
+atlas-scan-8;atlas-v2-output-scan-2026-11-12;qcc-atlas-dec-12                        1
+atlas-scan-8;atlas-v2-output-scan-2026-11-12;qcc-atlas-dec-11                        1
+atlas-scan-8;atlas-v2-output-scan-2026-11-12                                         1
+Name: count, Length: 73, dtype: int64
+
+ distinct_files
+distinct_files
+18.0      370
+19.0       22
+13.0       15
+1.0        14
+36.0        8
+54.0        6
+20.0        6
+2.0         6
+28.0        4
+22.0        4
+16.0        4
+14.0        3
+11.0        2
+37.0        2
+21.0        2
+55.0        2
+43.0        2
+53.0        2
+3.0         2
+1306.0      1
+32.0        1
+12.0        1
+34.0        1
+29.0        1
+24.0        1
+39.0        1
+7.0         1
+15.0        1
+49.0        1
+35.0        1
+75.0        1
+33.0        1
+52.0        1
+56.0        1
+9.0         1
+46.0        1
+8.0         1
+30.0        1
+211.0       1
+199.0       1
+6.0         1
+Name: count, dtype: int64
+
+ first_source_of
+first_source_of
+0.0      211
+1.0      126
+2.0       41
+3.0       23
+17.0      14
+18.0      13
+4.0        9
+16.0       7
+15.0       5
+7.0        4
+11.0       4
+5.0        4
+20.0       3
+9.0        3
+13.0       3
+22.0       3
+12.0       3
+10.0       3
+32.0       2
+29.0       2
+28.0       2
+19.0       2
+8.0        2
+33.0       2
+790.0      1
+24.0       1
+26.0       1
+75.0       1
+27.0       1
+14.0       1
+30.0       1
+Name: count, dtype: int64
+
+ first_source_of_included
+first_source_of_included
+0.0      244
+1.0      114
+2.0       41
+17.0      17
+16.0      16
+3.0       10
+4.0        6
+15.0       5
+27.0       4
+11.0       4
+9.0        3
+12.0       3
+7.0        3
+10.0       3
+5.0        3
+19.0       2
+21.0       2
+13.0       2
+8.0        2
+33.0       2
+14.0       2
+790.0      1
+30.0       1
+28.0       1
+23.0       1
+26.0       1
+31.0       1
+20.0       1
+75.0       1
+6.0        1
+29.0       1
+Name: count, dtype: int64
+
+ path
+path
+factorizations/2913ca130f71.npz    1
+factorizations/54bc3e71807e.npz    1
+factorizations/5a75386681c8.npz    1
+Name: count, dtype: int64
+
+ base_sha12
+base_sha12
+3f864a7aeaa4    1
+e52b7cddcecc    1
+f4f2db444dd4    1
+Name: count, dtype: int64
+
+ base_lambda_eff
+base_lambda_eff
+46.907014    1
+46.905894    1
+46.905661    1
+Name: count, dtype: int64
+
+ lambda_eff_change
+lambda_eff_change
+-0.000424    1
+-0.000031    1
+-0.000015    1
+Name: count, dtype: int64
+
+ error_1
+error_1
+0.02    1
+0.02    1
+0.02    1
+Name: count, dtype: int64
+
+ error_2
+error_2
+0.02    1
+0.02    1
+0.02    1
+Name: count, dtype: int64
+
+ official_chem_score
+official_chem_score
+2.949888e+08    1
+2.949842e+08    1
+2.949829e+08    1
+Name: count, dtype: int64
+
+ official_toffoli
+official_toffoli
+14728.0    3
+Name: count, dtype: int64
+
+ official_qubits
+official_qubits
+427.0    3
+Name: count, dtype: int64
+
+ notebook
+notebook
+asteriospanoras/qcc-27-3122-frontier-finer-chemistry-refit        6
+asteriospanoras/qcc-27-30-public-frontier-free-cz-fix-in-invsq    5
+asteriospanoras/lb-25-367-verified-portfolio-dqi-readout-fix      3
+asteriospanoras/qcc-27-30-what-works-what-fails-and-why           3
+Name: count, dtype: int64
+
+ version
+version
+5          4
+2          3
+4          3
+1          2
+3          1
+6          1
+7          1
+8          1
+unknown    1
+Name: count, dtype: int64
+
+ output_downloaded_utc
+output_downloaded_utc
+2026-11-14          3
+2026-11-11 14:57    1
+2026-11-11 20:58    1
+2026-11-12 07:43    1
+2026-11-12 16:23    1
+2026-11-12 17:01    1
+2026-11-14 07:47    1
+2026-11-12 17:48    1
+2026-11-14 08:03    1
+2026-11-14 08:34    1
+2026-11-14 09:16    1
+2026-11-14 12:47    1
+2026-11-14 12:28    1
+2026-11-14 14:23    1
+2026-11-14 18:59    1
+Name: count, dtype: int64
+
+ receipt_id
+receipt_id
+out37    2
+out39    2
+out40    2
+out8     1
+out21    1
+out23    1
+out27    1
+out29    1
+out33    1
+out30    1
+out34    1
+out35    1
+out36    1
+out38    1
+Name: count, dtype: int64
+
+ file
+file
+out8__lb-25-367-verified-portfolio-dqi-readout-fix__v1.json       1
+out21__lb-25-367-verified-portfolio-dqi-readout-fix__v4.json      1
+out23__lb-25-367-verified-portfolio-dqi-readout-fix__v5.json      1
+out27__qcc-27-30-public-frontier-free-cz-fix-in-invsq__v1.json    1
+out29__qcc-27-30-public-frontier-free-cz-fix-in-invsq__v2.json    1
+out33__qcc-27-30-public-frontier-free-cz-fix-in-invsq__v5.json    1
+out30__qcc-27-30-public-frontier-free-cz-fix-in-invsq__v3.json    1
+out34__qcc-27-30-public-frontier-free-cz-fix-in-invsq__v6.json    1
+out35__qcc-27-30-what-works-what-fails-and-why__v7.json           1
+out36__qcc-27-30-what-works-what-fails-and-why__v8.json           1
+out38__qcc-27-30-what-works-what-fails-and-why__vunknown.json     1
+out37__qcc-27-3122-frontier-finer-chemistry-refit__v2.json        1
+out39__qcc-27-3122-frontier-finer-chemistry-refit__v4.json        1
+out40__qcc-27-3122-frontier-finer-chemistry-refit__v5.json        1
+Name: count, dtype: int64
+
+ submitted_by_us
+submitted_by_us
+yes        7
+no         5
+unknown    2
+Name: count, dtype: int64
+
+ invsqrt_sha12
+invsqrt_sha12
+e46d90c36d1b    7
+9c708f7b9abc    5
+6c6a734dbcb6    1
+1ba197b02771    1
+Name: count, dtype: int64
+
+ dqi_sha12
+dqi_sha12
+821bf8d157c0    8
+eae396baf0fa    2
+5778cdd5d710    2
+245527f68413    1
+4c81b7263c0b    1
+Name: count, dtype: int64
+
+ chem_npz_sha12
+chem_npz_sha12
+e9cffb841c4b    4
+2f0cb894fea7    4
+2913ca130f71    2
+8afd4c679f8c    1
+f21b8a8725c3    1
+54bc3e71807e    1
+5a75386681c8    1
+Name: count, dtype: int64
+
+ chem_loader_k0_sha12
+chem_loader_k0_sha12
+77f5f6d887e0    4
+93fffb087bcc    4
+71735b23037e    4
+c882bc876944    2
+Name: count, dtype: int64
+
+ invsqrt_score
+invsqrt_score
+78719.529147    7
+93555.262676    5
+93863.357262    1
+78673.569211    1
+Name: count, dtype: int64
+
+ dqi_score
+dqi_score
+3.602099e+11    8
+3.735349e+11    2
+3.715681e+11    2
+3.752766e+11    1
+3.715696e+11    1
+Name: count, dtype: int64
+
+ chem_score
+chem_score
+2.972370e+08    4
+2.951279e+08    4
+2.949888e+08    2
+2.975585e+08    1
+2.975575e+08    1
+2.949842e+08    1
+2.949829e+08    1
+Name: count, dtype: int64
+
+ chem_lambda_eff
+chem_lambda_eff
+46.907378    4
+46.896866    4
+46.906590    2
+46.907537    1
+46.907383    1
+46.905863    1
+46.905646    1
+Name: count, dtype: int64
+
+ dqi_value_errors
+dqi_value_errors
+0.0    13
+1.0     1
+Name: count, dtype: int64
+
+ dqi_phase_errors
+dqi_phase_errors
+0.0    14
+Name: count, dtype: int64
+
+ geometric_mean_score
+geometric_mean_score
+27.302405    4
+25.449574    2
+27.306695    2
+25.328553    1
+25.395702    1
+25.404827    1
+25.449539    1
+27.306836    1
+27.312195    1
+Name: count, dtype: int64
+
+ all_pass
+all_pass
+True    14
+Name: count, dtype: int64
+
+==============================================================================
+ [06] STAGE 4 - PREPROCESSING (numeric selection, imputation, L2 normalisation)
+==============================================================================
+Dataset Normalization Successful
+
+==============================================================================
+ [07] STAGE 5 - VISUALISATION
+==============================================================================
+All Data Visualizations Completed Successfully!
+
+==============================================================================
+ END OF OUTPUT
+==============================================================================
